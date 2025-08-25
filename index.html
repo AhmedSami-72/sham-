@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="pageTitle">Restaurant - Delicious Moments</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button id="language-toggle" class="language-btn">
+            <span id="current-lang">EN</span>
+            <i class="fas fa-globe"></i>
+        </button>
+    </div>
+
+    <!-- Header / Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="logo-container">
+                <h1 class="restaurant-name" data-i18n="restaurantName">Restaurant Name</h1>
+            </div>
+            <p class="tagline" data-i18n="tagline">Delicious Moments Await – Authentic Taste, Always Fresh!</p>
+            <div class="notice-box">
+                <p data-i18n="underConstruction">This website is currently under construction, but we are open and accepting orders!</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- WhatsApp Order Section -->
+    <section class="order-section">
+        <div class="container">
+            <h2 data-i18n="orderHeading">Order Directly via WhatsApp</h2>
+            <p data-i18n="orderText">Place your order quickly and easily through WhatsApp. We'll confirm your order and let you know when it's ready!</p>
+            <a href="https://wa.me/49123456789" target="_blank" class="whatsapp-btn">
+                <i class="fab fa-whatsapp"></i>
+                <span data-i18n="orderNow">Order Now on WhatsApp</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <h2 data-i18n="aboutHeading">About Us</h2>
+            <p data-i18n="aboutText">We serve handcrafted meals made with love and fresh ingredients. Whether you're craving something hearty or light – we have something for everyone!</p>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location-section">
+        <div class="container">
+            <h2 data-i18n="findUs">Find Us Here</h2>
+            <p class="address" data-i18n="address">Hauptstraße 72, 97199 Ochsenfurt, Germany</p>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2582.508203852007!2d10.064447877107662!3d49.66356507145275!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a2872ad9d175df%3A0x4008cdc7b27b7d31!2sHauptstra%C3%9Fe%2072%2C%2097199%20Ochsenfurt!5e0!3m2!1sde!2sde!4v1755941260682!5m2!1sde!2sde" 
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p data-i18n="footerText">© 2023 Restaurant Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/49123456789" target="_blank" class="floating-whatsapp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
